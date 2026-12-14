@@ -1,0 +1,5 @@
+1. Cree un depot GitHub vide.
+2. Envoie tous les fichiers de ce dossier dans le depot, y compris le dossier .github.
+3. Ouvre Actions > Build Windows ZIP > Run workflow.
+4. A la fin, ouvre le resume du workflow et telecharge l'artefact Ethique-QCM-windows.
+5. Pour une Release publique : cree/pousse un tag v1.0.0 (voir README.md).
